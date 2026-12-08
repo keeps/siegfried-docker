@@ -5,7 +5,7 @@ ENV CGO_ENABLED=0
 RUN go install github.com/richardlehane/siegfried/cmd/sf@${SIEGFRIED_VERSION}
 RUN sf -update
 
-FROM alpine:3.24
+FROM alpine:3.25
 ARG SIEGFRIED_USER="siegfried"
 ARG SIEGFRIED_UID="1000"
 
